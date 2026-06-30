@@ -103,6 +103,5 @@ retail-customer-analytics/
 
 ## Tableau Dashboard
 
-[Link to published Tableau Public dashboard — add once published]
-
+**Live Dashboard:** https://public.tableau.com/app/profile/suyash.wagh6600/viz/RetailCustomerAnalytics/Dashboard1
 Visualizes: monthly revenue trend, RFM segment distribution, cohort retention heatmap, and Pareto curve.
